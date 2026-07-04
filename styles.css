@@ -157,16 +157,16 @@ body {
 }
 
 /* Cards */
-/* .card-grid {
+.card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 24px;
-} */
-.card-grid {
+}
+/* .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   gap: 24px;
-}
+} */
 
 .card {
   background: var(--white);
@@ -194,18 +194,18 @@ body {
 }
 
 /* Features row */
-/* .features {
+.features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 40px;
-} */
-.features {
+}
+/* .features {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 24px;
   margin-top: 40px;
-}
+} */
 
 .feature-box {
   background: var(--white);
