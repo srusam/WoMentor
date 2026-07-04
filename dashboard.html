@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WoMentor - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">WoMentor</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mentors.html">Mentors</a></li>
+      <li><a href="checkout.html">Checkout</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">My Dashboard</h1>
+    <p class="page-subtitle">Welcome back, Jane!</p>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Sessions Booked</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Active Mentor</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">$109</div>
+        <div class="stat-label">Total Spent</div>
+      </div>
+    </div>
+
+    <h2 style="margin-bottom: 16px;">Upcoming Session</h2>
+    <div class="card" style="max-width: 500px;">
+      <h3>Dr. Priya Sharma</h3>
+      <p>Software Engineering Career Chat</p>
+      <p style="color: var(--text-light); font-size: 14px; margin-bottom: 16px;">July 10, 2026 · 4:00 PM</p>
+      <a href="mentors.html" class="btn btn-primary">Book Another Session</a>
+    </div>
+
+    <div style="margin-top: 32px;">
+      <a href="checkout.html" class="btn btn-pink">Upgrade Plan</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>WoMentor &copy; 2026 — Empowering women in STEM</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="main.js"></script>
+</body>
+</html>

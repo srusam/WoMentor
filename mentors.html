@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WoMentor - Mentors</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">WoMentor</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mentors.html" class="active">Mentors</a></li>
+      <li><a href="checkout.html">Checkout</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Browse Mentors</h1>
+    <p class="page-subtitle">Pick a mentor and book a session.</p>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <h3>Dr. Priya Sharma</h3>
+        <p>Software Engineer · Google · 12 yrs exp</p>
+        <p class="card-price">$60 / session</p>
+        <button class="btn btn-primary btn-block" data-action="book">Book Session</button>
+      </div>
+
+      <div class="card">
+        <h3>Radhika Joshi</h3>
+        <p>Data Scientist · Meta · 8 yrs exp</p>
+        <p class="card-price">$55 / session</p>
+        <button class="btn btn-primary btn-block" data-action="book">Book Session</button>
+      </div>
+
+      <div class="card">
+        <h3>Dr. Rama Kulkarni</h3>
+        <p>Biomedical Engineer · MIT · 15 yrs exp</p>
+        <p class="card-price">$70 / session</p>
+        <button class="btn btn-primary btn-block" data-action="book">Book Session</button>
+      </div>
+
+      <div class="card">
+        <h3>Meena Ponkshe</h3>
+        <p>Product Manager · Amazon · 10 yrs exp</p>
+        <p class="card-price">$50 / session</p>
+        <button class="btn btn-primary btn-block" data-action="book">Book Session</button>
+      </div>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <button class="btn btn-secondary" data-action="notify">Can't find a match? Notify Me</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>WoMentor &copy; 2026 — Empowering women in STEM</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="main.js"></script>
+</body>
+</html>

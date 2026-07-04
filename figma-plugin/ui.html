@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, Arial, sans-serif;
+      padding: 16px;
+      background: #f8f7fc;
+    }
+    h2 {
+      font-size: 16px;
+      color: #6b4ce6;
+      margin-bottom: 4px;
+    }
+    p {
+      font-size: 12px;
+      color: #6b7280;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 8px;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .primary {
+      background: #6b4ce6;
+      color: white;
+    }
+    .secondary {
+      background: white;
+      color: #6b4ce6;
+      border: 2px solid #6b4ce6;
+    }
+    .primary:hover { background: #5538c9; }
+    .secondary:hover { background: #f0ebff; }
+  </style>
+</head>
+<body>
+  <h2>WoMentor Generator</h2>
+  <p>Creates all 4 website pages as Figma frames matching your HTML site.</p>
+
+  <button class="primary" id="all">Generate All Pages</button>
+  <button class="secondary" id="home">Home</button>
+  <button class="secondary" id="mentors">Mentors</button>
+  <button class="secondary" id="checkout">Checkout</button>
+  <button class="secondary" id="dashboard">Dashboard</button>
+
+  <script>
+    document.getElementById("all").onclick = () =>
+      parent.postMessage({ pluginMessage: { type: "generate", page: "all" } }, "*");
+    document.getElementById("home").onclick = () =>
+      parent.postMessage({ pluginMessage: { type: "generate", page: "home" } }, "*");
+    document.getElementById("mentors").onclick = () =>
+      parent.postMessage({ pluginMessage: { type: "generate", page: "mentors" } }, "*");
+    document.getElementById("checkout").onclick = () =>
+      parent.postMessage({ pluginMessage: { type: "generate", page: "checkout" } }, "*");
+    document.getElementById("dashboard").onclick = () =>
+      parent.postMessage({ pluginMessage: { type: "generate", page: "dashboard" } }, "*");
+  </script>
+</body>
+</html>
